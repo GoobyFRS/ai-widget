@@ -1,4 +1,4 @@
-# ai-widget
+# Goobers AI Widget
 
 Monitor Claude Code and Copilot plan utilization in a MacOS widget.
 
@@ -35,3 +35,8 @@ Print the numbers without the UI:
 
 The app never reads or stores credentials; both CLIs use their own logins.
 A `?` after a percentage means the last refresh failed and the value is old.
+
+### Community
+
+Join the [Discord](https://discord.gg/ge6necsyxR).
+
